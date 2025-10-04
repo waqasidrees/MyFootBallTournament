@@ -11,7 +11,9 @@ public class Main {
         Team Nantes = new Team ("Nantes", "France");
         Team Nice = new Team ("Nice", "France");
         Team Marseille = new Team ("Marseille", "France");
-        ArrayList<Team> teams= new ArrayList<>(Arrays.asList(toulouse,Lyon,Paris, Nantes, Nice, Marseille));
+        Team Lille = new Team("Lille", "France");
+        Team Reims = new Team("Reims", "France");
+        ArrayList<Team> teams= new ArrayList<>(Arrays.asList(toulouse,Lyon,Paris, Nantes, Nice, Marseille, Lille, Reims));
         Tournament tournament= new Tournament("WorldCup",teams);
         tournament.Schedule();
         tournament.Score_Table();
